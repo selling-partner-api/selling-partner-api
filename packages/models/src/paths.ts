@@ -1433,7 +1433,7 @@ export interface paths {
          *     | 1.133 | 25 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may have higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon/sp-api/docs/usage-plans-and-rate-limits). */
-        post: operations["submitInvoice"];
+        post: operations["deliveryShipmentInvoiceV2022-07-01_submitInvoice"];
         delete?: never;
         options?: never;
         head?: never;
@@ -1456,7 +1456,7 @@ export interface paths {
          *     | 1.133 | 25 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may have higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon/sp-api/docs/usage-plans-and-rate-limits). */
-        get: operations["getInvoiceStatus"];
+        get: operations["deliveryShipmentInvoiceV2022-07-01_getInvoiceStatus"];
         put?: never;
         post?: never;
         delete?: never;
@@ -1626,7 +1626,7 @@ export interface paths {
             cookie?: never;
         };
         /** @description Get a list of shipments created for the seller in the status you specify. Shipments can be further filtered based on the fulfillment node or the time of the shipments' last update. */
-        get: operations["getShipments"];
+        get: operations["externalFulfillmentShipments_2024-09-11_getShipments"];
         put?: never;
         /** @description Creates a sandbox shipment to simulate order creation in the test environment. This operation is available only in the sandbox environment. The shipment is created with the specified configuration including shipping type and order type. */
         post: operations["createSandboxShipment"];
@@ -1699,7 +1699,7 @@ export interface paths {
         };
         get?: never;
         /** @description Updates the details about the packages that will be used to fulfill the specified shipment. */
-        put: operations["updatePackage"];
+        put: operations["externalFulfillmentShipments_2024-09-11_updatePackage"];
         post?: never;
         delete?: never;
         options?: never;
@@ -1842,7 +1842,7 @@ export interface paths {
          *     | 2 | 30 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["fulfillmentInboundV0_getShipments"];
+        get: operations["getShipments"];
         put?: never;
         post?: never;
         delete?: never;
@@ -2410,7 +2410,7 @@ export interface paths {
          *     | 1.133 | 25 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](doc:usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["shipmentInvoicingV0_getInvoiceStatus"];
+        get: operations["getInvoiceStatus"];
         put?: never;
         post?: never;
         delete?: never;
@@ -2639,7 +2639,7 @@ export interface paths {
             cookie?: never;
         };
         /** @description Returns invoice details, including header and line items, for the specified invoice. */
-        get: operations["getInvoice"];
+        get: operations["financesInvoices_2026-06-25_getInvoice"];
         put?: never;
         post?: never;
         delete?: never;
@@ -2861,7 +2861,7 @@ export interface paths {
          * Find particular Amazon Seller Wallet account transaction by Amazon transaction identifier
          * @description Find a transaction by the Amazon transaction identifier.
          */
-        get: operations["sellerWallet_2024-03-01_getTransaction"];
+        get: operations["getTransaction"];
         put?: never;
         post?: never;
         delete?: never;
@@ -3125,7 +3125,7 @@ export interface paths {
          *     | 2 | 30 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["fulfillmentOutbound_2026-07-04_getOrder"];
+        get: operations["getOrder"];
         /** @description Update and/or request shipment for a fulfillment order with an order hold on it.
          *
          *     **Usage Plan:**
@@ -3177,7 +3177,7 @@ export interface paths {
         };
         get?: never;
         /** @description Update package information for a specific package in a fulfillment order. This is a sandbox-only operation and must be directed to a sandbox endpoint. Refer to [Fulfillment Outbound Dynamic Sandbox Guide](https://developer-docs.amazon.com/sp-api/docs/fulfillment-outbound-dynamic-sandbox-guide) and [Selling Partner API sandbox](https://developer-docs.amazon.com/sp-api/docs/the-selling-partner-api-sandbox) for more information. */
-        put: operations["fulfillmentOutbound_2026-07-04_updatePackage"];
+        put: operations["updatePackage"];
         post?: never;
         delete?: never;
         options?: never;
@@ -3620,7 +3620,7 @@ export interface paths {
          *     | 2 | 6 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The preceding table contains the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may have higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["fulfillmentInbound_2024-03-20_getShipment"];
+        get: operations["getShipment"];
         put?: never;
         post?: never;
         delete?: never;
@@ -4748,7 +4748,7 @@ export interface paths {
          *     | 2 | 2 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that are applied to the requested operation when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may have higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        post: operations["merchantFulfillmentV0_createShipment"];
+        post: operations["createShipment"];
         delete?: never;
         options?: never;
         head?: never;
@@ -4783,7 +4783,7 @@ export interface paths {
          *     | 1 | 1 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that are applied to the requested operation when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may have higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        delete: operations["merchantFulfillmentV0_cancelShipment"];
+        delete: operations["cancelShipment"];
         options?: never;
         head?: never;
         patch?: never;
@@ -5020,7 +5020,7 @@ export interface paths {
          *     | 0.5 | 30 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that are applied to the requested operation, when available. The preceding table contains the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may receive higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api) in the Selling Partner API documentation. */
-        get: operations["getOrder"];
+        get: operations["orders_2026-01-01_getOrder"];
         put?: never;
         post?: never;
         delete?: never;
@@ -5830,7 +5830,7 @@ export interface paths {
          *     | 0.016 | 15 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may have higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["sellers_getAccount"];
+        get: operations["getAccount"];
         put?: never;
         post?: never;
         delete?: never;
@@ -6289,7 +6289,7 @@ export interface paths {
          *     | 5 | 15 |
          *
          *     For more information, see "Usage Plans and Rate Limits" in the Selling Partner API documentation. */
-        get: operations["getAccount"];
+        get: operations["shipping_getAccount"];
         put?: never;
         post?: never;
         delete?: never;
@@ -6366,7 +6366,7 @@ export interface paths {
          *     | 5 | 15 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](doc:usage-plans-and-rate-limits-in-the-sp-api). */
-        post: operations["createShipment"];
+        post: operations["shipping_createShipment"];
         delete?: never;
         options?: never;
         head?: never;
@@ -6389,7 +6389,7 @@ export interface paths {
          *     | 5 | 15 |
          *
          *     For more information, see "Usage Plans and Rate Limits" in the Selling Partner API documentation. */
-        get: operations["getShipment"];
+        get: operations["shipping_getShipment"];
         put?: never;
         post?: never;
         delete?: never;
@@ -6826,7 +6826,7 @@ export interface paths {
          *     | 80 | 100 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values then those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        put: operations["cancelShipment"];
+        put: operations["shippingV2_cancelShipment"];
         post?: never;
         delete?: never;
         options?: never;
@@ -7294,7 +7294,7 @@ export interface paths {
         };
         /** @description Returns invoice data for the specified invoice. This operation returns only a subset of the invoices data; refer to the response definition to get all the possible attributes.
          *     To get the full invoice, use the `createInvoicesExport` operation to start an export request. */
-        get: operations["InvoicesApiModel_2024-06-19_getInvoice"];
+        get: operations["getInvoice"];
         put?: never;
         post?: never;
         delete?: never;
@@ -7416,7 +7416,7 @@ export interface paths {
          *     | 10 | 10 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values then those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](doc:usage-plans-and-rate-limits-in-the-sp-api). */
-        post: operations["vendorDirectFulfillmentOrders_2021-12-28_submitAcknowledgement"];
+        post: operations["submitAcknowledgement"];
         delete?: never;
         options?: never;
         head?: never;
@@ -7566,7 +7566,7 @@ export interface paths {
          *     | 10 | 10 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        post: operations["vendorDirectFulfillmentPaymentsV1_submitInvoice"];
+        post: operations["submitInvoice"];
         delete?: never;
         options?: never;
         head?: never;
@@ -8108,7 +8108,7 @@ export interface paths {
          *     | 10 | 10 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values then those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](doc:usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["getTransactionStatus"];
+        get: operations["vendorDirectFulfillmentTransactions_2021-12-28_getTransactionStatus"];
         put?: never;
         post?: never;
         delete?: never;
@@ -8133,7 +8133,7 @@ export interface paths {
          *     | 10 | 10 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["vendorDirectFulfillmentTransactionsV1_getTransactionStatus"];
+        get: operations["getTransactionStatus"];
         put?: never;
         post?: never;
         delete?: never;
@@ -8160,7 +8160,7 @@ export interface paths {
          *     | 10 | 10 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may have higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        post: operations["submitAcknowledgement"];
+        post: operations["vendorOrders_submitAcknowledgement"];
         delete?: never;
         options?: never;
         head?: never;
@@ -8376,7 +8376,7 @@ export interface paths {
          *     | 10 | 20 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["getTransaction"];
+        get: operations["vendorTransactionStatus_getTransaction"];
         put?: never;
         post?: never;
         delete?: never;
@@ -25376,6 +25376,7 @@ export interface components {
              *     - `PENDING_SCHEDULE` (Package awaiting pickup scheduling)
              *     - `PENDING_PICK_UP` (Package ready for carrier collection from seller)
              *     - `PENDING_DROP_OFF` (Package awaiting seller delivery to carrier)
+             *     - `PENDING_CARRIER_SCAN` (Package awaiting first carrier scan)
              *     - `LABEL_CANCELLED` (Shipping label canceled by seller)
              *     - `PICKED_UP` (Package collected by carrier from seller location)
              *     - `DROPPED_OFF` (Package delivered to carrier by seller)
@@ -45343,7 +45344,7 @@ export interface operations {
             };
         };
     };
-    submitInvoice: {
+    "deliveryShipmentInvoiceV2022-07-01_submitInvoice": {
         parameters: {
             query?: {
                 /**
@@ -45486,7 +45487,7 @@ export interface operations {
             };
         };
     };
-    getInvoiceStatus: {
+    "deliveryShipmentInvoiceV2022-07-01_getInvoiceStatus": {
         parameters: {
             query: {
                 /**
@@ -46629,7 +46630,7 @@ export interface operations {
             };
         };
     };
-    getShipments: {
+    "externalFulfillmentShipments_2024-09-11_getShipments": {
         parameters: {
             query: {
                 /**
@@ -47730,7 +47731,7 @@ export interface operations {
             };
         };
     };
-    updatePackage: {
+    "externalFulfillmentShipments_2024-09-11_updatePackage": {
         parameters: {
             query?: never;
             header?: never;
@@ -48803,7 +48804,7 @@ export interface operations {
             };
         };
     };
-    fulfillmentInboundV0_getShipments: {
+    getShipments: {
         parameters: {
             query: {
                 /** @description A date used for selecting inbound shipments that were last updated after (or at) a specified time. The selection includes updates made by Amazon and by the seller. */
@@ -51615,7 +51616,7 @@ export interface operations {
             };
         };
     };
-    shipmentInvoicingV0_getInvoiceStatus: {
+    getInvoiceStatus: {
         parameters: {
             query?: never;
             header?: never;
@@ -53098,7 +53099,7 @@ export interface operations {
             };
         };
     };
-    getInvoice: {
+    "financesInvoices_2026-06-25_getInvoice": {
         parameters: {
             query: {
                 /**
@@ -54746,7 +54747,7 @@ export interface operations {
             };
         };
     };
-    "sellerWallet_2024-03-01_getTransaction": {
+    getTransaction: {
         parameters: {
             query: {
                 /**
@@ -56641,7 +56642,7 @@ export interface operations {
             };
         };
     };
-    "fulfillmentOutbound_2026-07-04_getOrder": {
+    getOrder: {
         parameters: {
             query?: {
                 /**
@@ -57075,7 +57076,7 @@ export interface operations {
             };
         };
     };
-    "fulfillmentOutbound_2026-07-04_updatePackage": {
+    updatePackage: {
         parameters: {
             query?: never;
             header?: {
@@ -59585,7 +59586,7 @@ export interface operations {
             };
         };
     };
-    "fulfillmentInbound_2024-03-20_getShipment": {
+    getShipment: {
         parameters: {
             query?: never;
             header?: never;
@@ -66545,7 +66546,7 @@ export interface operations {
             };
         };
     };
-    merchantFulfillmentV0_createShipment: {
+    createShipment: {
         parameters: {
             query?: never;
             header?: never;
@@ -66763,7 +66764,7 @@ export interface operations {
             };
         };
     };
-    merchantFulfillmentV0_cancelShipment: {
+    cancelShipment: {
         parameters: {
             query?: never;
             header?: never;
@@ -68376,7 +68377,7 @@ export interface operations {
             };
         };
     };
-    getOrder: {
+    "orders_2026-01-01_getOrder": {
         parameters: {
             query?: {
                 /**
@@ -72527,7 +72528,7 @@ export interface operations {
             };
         };
     };
-    sellers_getAccount: {
+    getAccount: {
         parameters: {
             query?: never;
             header?: never;
@@ -75034,7 +75035,7 @@ export interface operations {
             };
         };
     };
-    getAccount: {
+    shipping_getAccount: {
         parameters: {
             query?: never;
             header?: never;
@@ -75359,7 +75360,7 @@ export interface operations {
             };
         };
     };
-    createShipment: {
+    shipping_createShipment: {
         parameters: {
             query?: never;
             header?: never;
@@ -75469,7 +75470,7 @@ export interface operations {
             };
         };
     };
-    getShipment: {
+    shipping_getShipment: {
         parameters: {
             query?: never;
             header?: never;
@@ -77781,7 +77782,7 @@ export interface operations {
             };
         };
     };
-    cancelShipment: {
+    shippingV2_cancelShipment: {
         parameters: {
             query?: never;
             header?: {
@@ -81457,7 +81458,7 @@ export interface operations {
             };
         };
     };
-    "InvoicesApiModel_2024-06-19_getInvoice": {
+    getInvoice: {
         parameters: {
             query: {
                 /** @description The marketplace from which you want the invoice. */
@@ -82164,7 +82165,7 @@ export interface operations {
             };
         };
     };
-    "vendorDirectFulfillmentOrders_2021-12-28_submitAcknowledgement": {
+    submitAcknowledgement: {
         parameters: {
             query?: never;
             header?: never;
@@ -82891,7 +82892,7 @@ export interface operations {
             };
         };
     };
-    vendorDirectFulfillmentPaymentsV1_submitInvoice: {
+    submitInvoice: {
         parameters: {
             query?: never;
             header?: never;
@@ -85672,7 +85673,7 @@ export interface operations {
             };
         };
     };
-    getTransactionStatus: {
+    "vendorDirectFulfillmentTransactions_2021-12-28_getTransactionStatus": {
         parameters: {
             query?: never;
             header?: never;
@@ -85791,7 +85792,7 @@ export interface operations {
             };
         };
     };
-    vendorDirectFulfillmentTransactionsV1_getTransactionStatus: {
+    getTransactionStatus: {
         parameters: {
             query?: never;
             header?: never;
@@ -85910,7 +85911,7 @@ export interface operations {
             };
         };
     };
-    submitAcknowledgement: {
+    vendorOrders_submitAcknowledgement: {
         parameters: {
             query?: never;
             header?: never;
@@ -87074,7 +87075,7 @@ export interface operations {
             };
         };
     };
-    getTransaction: {
+    vendorTransactionStatus_getTransaction: {
         parameters: {
             query?: never;
             header?: never;
