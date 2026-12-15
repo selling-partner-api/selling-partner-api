@@ -24,6 +24,25 @@ A curated list of official SP-API documentation, tools, community hubs, and prac
 
 ---
 
+## Reading a JSON_LISTINGS_FEED processing report
+
+Count issue rows and affected messages separately. For example, these two entries in the processing report refer to **one** submitted message:
+
+```json
+[
+  { "messageId": 7, "severity": "ERROR", "message": "Example error" },
+  { "messageId": 7, "severity": "WARNING", "message": "Example warning" }
+]
+```
+
+1. Match the report header's `feedId` to the submission receipt and check the seller. Message IDs are scoped to that feed.
+2. Join top-level `issues[].messageId` to the original `messages[].messageId` to recover the SKU. Do not use the array index: message 7 could be the first entry.
+3. Keep issues without a message ID separate. If an ID is present but absent from the submitted copy, check that you have the right files before retrying anything.
+
+See Amazon's [v2 processing report schema](https://github.com/amzn/selling-partner-api-models/blob/main/schemas/feeds/listings-feed-processing-report-schema-v2.json). For a worked example with fictional data, try the [Kit feed issue checker](https://kit.chcbz.net/tools/amazon-listings-feed-issue-readback/). A processing report alone does not confirm that a listing is live.
+
+---
+
 ## Summary Table
 
 | Category             | Purpose                                                  |
