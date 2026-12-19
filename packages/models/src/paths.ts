@@ -1023,7 +1023,7 @@ export interface paths {
          *     | 2 | 2 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](doc:usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["catalogItems_2020-12-01_searchCatalogItems"];
+        get: operations["searchCatalogItems"];
         put?: never;
         post?: never;
         delete?: never;
@@ -1048,7 +1048,7 @@ export interface paths {
          *     | 2 | 2 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](doc:usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["catalogItems_2020-12-01_getCatalogItem"];
+        get: operations["getCatalogItem"];
         put?: never;
         post?: never;
         delete?: never;
@@ -1073,7 +1073,7 @@ export interface paths {
          *     | 2 | 2 |
          *
          *     The `x-amzn-RateLimit-Limit` response header contains the usage plan rate limits for the operation, when available. The preceding table contains the default rate and burst values for this operation. Selling partners whose business demands require higher throughput might have higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["searchCatalogItems"];
+        get: operations["catalogItems_2022-04-01_searchCatalogItems"];
         put?: never;
         post?: never;
         delete?: never;
@@ -1098,7 +1098,7 @@ export interface paths {
          *     | 2 | 2 |
          *
          *     The `x-amzn-RateLimit-Limit` response header contains the usage plan rate limits for the operation, when available. The preceding table contains the default rate and burst values for this operation. Selling partners whose business demands require higher throughput might have higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["getCatalogItem"];
+        get: operations["catalogItems_2022-04-01_getCatalogItem"];
         put?: never;
         post?: never;
         delete?: never;
@@ -2387,7 +2387,7 @@ export interface paths {
          *     | 1.133 | 25 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](doc:usage-plans-and-rate-limits-in-the-sp-api). */
-        post: operations["shipmentInvoicingV0_submitInvoice"];
+        post: operations["submitInvoice"];
         delete?: never;
         options?: never;
         head?: never;
@@ -2639,7 +2639,7 @@ export interface paths {
             cookie?: never;
         };
         /** @description Returns invoice details, including header and line items, for the specified invoice. */
-        get: operations["getInvoice"];
+        get: operations["financesInvoices_2026-06-25_getInvoice"];
         put?: never;
         post?: never;
         delete?: never;
@@ -2861,7 +2861,7 @@ export interface paths {
          * Find particular Amazon Seller Wallet account transaction by Amazon transaction identifier
          * @description Find a transaction by the Amazon transaction identifier.
          */
-        get: operations["getTransaction"];
+        get: operations["sellerWallet_2024-03-01_getTransaction"];
         put?: never;
         post?: never;
         delete?: never;
@@ -3160,7 +3160,7 @@ export interface paths {
          *     | 2 | 30 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        put: operations["cancelOrder"];
+        put: operations["fulfillmentOutbound_2026-07-04_cancelOrder"];
         post?: never;
         delete?: never;
         options?: never;
@@ -4247,7 +4247,7 @@ export interface paths {
          *     | 5 | 10 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        put: operations["putListingsItem"];
+        put: operations["listingsItems_2020-09-01_putListingsItem"];
         post?: never;
         /** @description Delete a listings item for a selling partner.
          *
@@ -4260,7 +4260,7 @@ export interface paths {
          *     | 5 | 10 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        delete: operations["deleteListingsItem"];
+        delete: operations["listingsItems_2020-09-01_deleteListingsItem"];
         options?: never;
         head?: never;
         /** @description Partially update (patch) a listings item for a selling partner. Only top-level listings item attributes can be patched. Patching nested attributes is not supported.
@@ -4274,7 +4274,7 @@ export interface paths {
          *     | 5 | 10 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        patch: operations["patchListingsItem"];
+        patch: operations["listingsItems_2020-09-01_patchListingsItem"];
         trace?: never;
     };
     "/listings/2021-08-01/items/{sellerId}": {
@@ -4328,7 +4328,7 @@ export interface paths {
          *     | 5 | 10 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput can receive higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api) in the Selling Partner API documentation. */
-        put: operations["listingsItems_2021-08-01_putListingsItem"];
+        put: operations["putListingsItem"];
         post?: never;
         /** @description Deletes a listings item for a selling partner.
          *
@@ -4339,7 +4339,7 @@ export interface paths {
          *     | 5 | 5 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput can receive higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api) in the Selling Partner API documentation. */
-        delete: operations["listingsItems_2021-08-01_deleteListingsItem"];
+        delete: operations["deleteListingsItem"];
         options?: never;
         head?: never;
         /** @description Partially update (patch) a listings item for a selling partner. Only top-level listings item attributes can be patched. Patching nested attributes is not supported.
@@ -4351,7 +4351,7 @@ export interface paths {
          *     | 5 | 5 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput can receive higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api) in the Selling Partner API documentation. */
-        patch: operations["listingsItems_2021-08-01_patchListingsItem"];
+        patch: operations["patchListingsItem"];
         trace?: never;
     };
     "/listings/2021-08-01/restrictions": {
@@ -4748,7 +4748,7 @@ export interface paths {
          *     | 2 | 2 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that are applied to the requested operation when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may have higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        post: operations["merchantFulfillmentV0_createShipment"];
+        post: operations["createShipment"];
         delete?: never;
         options?: never;
         head?: never;
@@ -4783,7 +4783,7 @@ export interface paths {
          *     | 1 | 1 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that are applied to the requested operation when available. The preceding table indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may have higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        delete: operations["merchantFulfillmentV0_cancelShipment"];
+        delete: operations["cancelShipment"];
         options?: never;
         head?: never;
         patch?: never;
@@ -5022,6 +5022,31 @@ export interface paths {
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that are applied to the requested operation, when available. The preceding table contains the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may receive higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api) in the Selling Partner API documentation. */
         get: operations["orders_2026-01-01_getOrder"];
         put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/orders/2026-01-01/orders/{orderId}/cancellation": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** @description Cancels the order you specify. Partial cancellations are not supported.
+         *
+         *     **Usage Plan:**
+         *
+         *     | Rate (requests per second) | Burst |
+         *     | ---- | ---- |
+         *     | 1 | 5 |
+         *
+         *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that are applied to the requested operation, when available. The preceding table contains the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may receive higher rate and burst values than those shown here. For more information, refer to [Usage Plans and Rate Limits](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api) in the Selling Partner API documentation. */
+        put: operations["cancelOrder"];
         post?: never;
         delete?: never;
         options?: never;
@@ -6366,7 +6391,7 @@ export interface paths {
          *     | 5 | 15 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](doc:usage-plans-and-rate-limits-in-the-sp-api). */
-        post: operations["createShipment"];
+        post: operations["shipping_createShipment"];
         delete?: never;
         options?: never;
         head?: never;
@@ -6826,7 +6851,7 @@ export interface paths {
          *     | 80 | 100 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values then those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        put: operations["cancelShipment"];
+        put: operations["shippingV2_cancelShipment"];
         post?: never;
         delete?: never;
         options?: never;
@@ -7294,7 +7319,7 @@ export interface paths {
         };
         /** @description Returns invoice data for the specified invoice. This operation returns only a subset of the invoices data; refer to the response definition to get all the possible attributes.
          *     To get the full invoice, use the `createInvoicesExport` operation to start an export request. */
-        get: operations["InvoicesApiModel_2024-06-19_getInvoice"];
+        get: operations["getInvoice"];
         put?: never;
         post?: never;
         delete?: never;
@@ -7566,7 +7591,7 @@ export interface paths {
          *     | 10 | 10 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        post: operations["submitInvoice"];
+        post: operations["vendorDirectFulfillmentPaymentsV1_submitInvoice"];
         delete?: never;
         options?: never;
         head?: never;
@@ -8108,7 +8133,7 @@ export interface paths {
          *     | 10 | 10 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values then those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](doc:usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["vendorDirectFulfillmentTransactions_2021-12-28_getTransactionStatus"];
+        get: operations["getTransactionStatus"];
         put?: never;
         post?: never;
         delete?: never;
@@ -8133,7 +8158,7 @@ export interface paths {
          *     | 10 | 10 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["getTransactionStatus"];
+        get: operations["vendorDirectFulfillmentTransactionsV1_getTransactionStatus"];
         put?: never;
         post?: never;
         delete?: never;
@@ -8318,7 +8343,7 @@ export interface paths {
         put?: never;
         /**
          * SubmitShipments
-         * @description Submits one or more shipment request for vendor Orders.
+         * @description Submits one or more shipment requests for vendor orders.
          *
          *     **Usage Plan:**
          *
@@ -8376,7 +8401,7 @@ export interface paths {
          *     | 10 | 20 |
          *
          *     The `x-amzn-RateLimit-Limit` response header returns the usage plan rate limits that were applied to the requested operation, when available. The table above indicates the default rate and burst values for this operation. Selling partners whose business demands require higher throughput may see higher rate and burst values than those shown here. For more information, see [Usage Plans and Rate Limits in the Selling Partner API](https://developer-docs.amazon.com/sp-api/docs/usage-plans-and-rate-limits-in-the-sp-api). */
-        get: operations["vendorTransactionStatus_getTransaction"];
+        get: operations["getTransaction"];
         put?: never;
         post?: never;
         delete?: never;
@@ -15371,7 +15396,7 @@ export interface components {
              * @description Enumerated set of related item identifier names for the item.
              * @enum {string}
              */
-            itemRelatedIdentifierName?: "ORDER_ADJUSTMENT_ITEM_ID" | "COUPON_ID" | "REMOVAL_SHIPMENT_ITEM_ID" | "TRANSACTION_ID";
+            itemRelatedIdentifierName?: "ORDER_ADJUSTMENT_ITEM_ID" | "COUPON_ID" | "REMOVAL_SHIPMENT_ITEM_ID" | "TRANSACTION_ID" | "INVOICE_ID";
             /** @description Corresponding value to `ItemRelatedIdentifierName`. */
             itemRelatedIdentifierValue?: string;
         };
@@ -15457,7 +15482,7 @@ export interface components {
              * @description An enumerated set of related business identifier names.
              * @enum {string}
              */
-            relatedIdentifierName?: "ORDER_ID" | "SHIPMENT_ID" | "FINANCIAL_EVENT_GROUP_ID" | "REFUND_ID" | "INVOICE_ID" | "DISBURSEMENT_ID" | "TRANSFER_ID" | "DEFERRED_TRANSACTION_ID" | "RELEASE_TRANSACTION_ID" | "SETTLEMENT_ID";
+            relatedIdentifierName?: "ORDER_ID" | "SHIPMENT_ID" | "FINANCIAL_EVENT_GROUP_ID" | "REFUND_ID" | "INVOICE_ID" | "DISBURSEMENT_ID" | "TRANSFER_ID" | "DEFERRED_TRANSACTION_ID" | "RELEASE_TRANSACTION_ID" | "SETTLEMENT_ID" | "ADJUSTMENT_EVENT_ID" | "SELLER_REMOVAL_ORDER_ID";
             /** @description Corresponding value of `RelatedIdentifierName`. */
             relatedIdentifierValue?: string;
         };
@@ -20393,7 +20418,7 @@ export interface components {
             /** @description An identifier the seller assigns to the return item. */
             sellerReturnItemId: string;
             /** @description The return reason code assigned to the return item by the seller. */
-            sellerReturnReasonCode: string;
+            sellerReturnReasonCode?: string;
             status: components["schemas"]["fulfillmentOutbound_2020-07-01_FulfillmentReturnItemStatus"];
             statusChangedDate: components["schemas"]["fulfillmentOutbound_2020-07-01_Timestamp"];
         };
@@ -23751,10 +23776,7 @@ export interface components {
         };
         /** @description Currency type and amount. */
         merchantFulfillmentV0_CurrencyAmount: {
-            /**
-             * Format: double
-             * @description The currency amount.
-             */
+            /** @description The currency amount. */
             Amount: number;
             /** @description Three-digit currency code in ISO 4217 format. */
             CurrencyCode: string;
@@ -24754,6 +24776,27 @@ export interface components {
              *     **Possible values**: `SELLER_ORDER_ID` */
             aliasType: string;
         };
+        /** @description Information about an applicant on a payment application. */
+        "orders_2026-01-01_Applicant": {
+            address?: components["schemas"]["orders_2026-01-01_CustomerAddress"];
+            /** @description The email address of the applicant. */
+            email?: string;
+            /** @description The first name of the applicant. */
+            firstName?: string;
+            /** @description The last name of the applicant. */
+            lastName?: string;
+            /** @description The middle name of the applicant. */
+            middleName?: string;
+            /** @description The phone number of the applicant, including the country calling code (for example, `+447700900000`). */
+            phone?: string;
+            /** @description The role of the applicant on the payment application.
+             *
+             *     - `PRIMARY`: The primary applicant.
+             *     - `CO_APPLICANT`: The co-applicant.
+             *
+             *     **Possible values**: `PRIMARY`, `CO_APPLICANT` */
+            type: string;
+        };
         /** @description The Amazon Standard Identification Number (ASIN), which uniquely identifies a product (catalog item). */
         "orders_2026-01-01_Asin": string;
         /** @description Another order that has a direct business relationship with the current order, such as replacements or exchanges. */
@@ -24809,6 +24852,20 @@ export interface components {
             /** @description The purchase order (PO) number entered by the buyer at checkout. Only returned for orders where the buyer entered a PO number at checkout. */
             buyerPurchaseOrderNumber?: string;
         };
+        /**
+         * @description The request body of the `cancelOrder` operation, which includes the reason for the cancellation.
+         * @example {
+         *       "cancelReasonCode": "NO_INVENTORY"
+         *     }
+         */
+        "orders_2026-01-01_CancelOrderRequest": {
+            cancelReasonCode: components["schemas"]["orders_2026-01-01_CancelReasonCode"];
+        };
+        /**
+         * @description Predefined codes that specify why an order is canceled, used for tracking and reporting purposes.
+         * @enum {string}
+         */
+        "orders_2026-01-01_CancelReasonCode": "NO_INVENTORY" | "BUYER_CANCELLED" | "SHIPPING_ADDRESS_UNDELIVERABLE" | "CUSTOMER_EXCHANGE" | "PRICING_ERROR";
         /**
          * @description Classification of the enforcement level required for shipping and delivery constraints.
          * @enum {string}
@@ -24988,6 +25045,15 @@ export interface components {
             quantityUnfulfilled?: number;
             shipping?: components["schemas"]["orders_2026-01-01_ItemShipping"];
         };
+        /** @description Additional product identifier. Each identifier consists of a `type` and a `value`. */
+        "orders_2026-01-01_ItemIdentifier": {
+            /** @description The type of identifier.
+             *
+             *     **Possible values**: `VIN` (vehicle identification number), `VRN` (vehicle registration number), `STOCK_NUMBER` (the seller's stock number) */
+            type: string;
+            /** @description The identifier's value. For example, the vehicle's VIN when `type` is `VIN`. */
+            value: string;
+        };
         /** @description Additional requirements needed for cross-border shipping of an order item. */
         "orders_2026-01-01_ItemInternationalShipping": {
             /** @description Import One-Stop Shop registration number required for EU VAT compliance when shipping from outside the European Union. Sellers shipping to the EU from outside the EU must provide this IOSS number to their carrier when Amazon has collected the VAT on the sale. */
@@ -25053,7 +25119,13 @@ export interface components {
         "orders_2026-01-01_ItemProduct": {
             asin?: components["schemas"]["orders_2026-01-01_Asin"];
             condition?: components["schemas"]["orders_2026-01-01_ItemCondition"];
+            /** @description The country in which the product was manufactured or produced, captured from the product offer when the order was placed. An ISO 3166-1 alpha-2 country code. For example, CN. */
+            countryOfOrigin?: string;
             customization?: components["schemas"]["orders_2026-01-01_ItemCustomization"];
+            /** @description The tariff classification for the product offer when the order was placed, in the nomenclature the order's marketplace uses: the World Customs Organization's Harmonized System (HS) or a country-specific extension of it, such as the US Harmonized Tariff Schedule (HTS) or Turkiye's GTIP. For example, 8518210000. */
+            harmonizedSystemCode?: string;
+            /** @description Additional identifiers associated with this product. */
+            itemIdentifiers?: components["schemas"]["orders_2026-01-01_ItemIdentifier"][];
             price?: components["schemas"]["orders_2026-01-01_ItemPrice"];
             sellerSku?: components["schemas"]["orders_2026-01-01_SKU"];
             /** @description Unique serial numbers for products that require individual tracking, typically provided for FBA orders. */
@@ -25199,10 +25271,11 @@ export interface components {
             /** @description Shipping packages created for this order, including tracking information. **Note:** Only available for merchant-fulfilled (FBM) orders. */
             packages?: components["schemas"]["orders_2026-01-01_OrderPackage"][];
             payment?: components["schemas"]["orders_2026-01-01_OrderPayment"];
+            preFulfillment?: components["schemas"]["orders_2026-01-01_OrderPreFulfillment"];
             proceeds?: components["schemas"]["orders_2026-01-01_OrderProceeds"];
             /** @description Special programs associated with this order that may affect fulfillment or customer experience.
              *
-             *     **Possible values**: `AMAZON_BAZAAR`, `AMAZON_BUSINESS`, `AMAZON_EASY_SHIP`, `AMAZON_HAUL`, `DELIVERY_BY_AMAZON`, `FBM_SHIP_PLUS`, `INVOICE_BY_AMAZON`, `IN_STORE_PICK_UP`, `PREMIUM`, `PREORDER`, `PRIME` */
+             *     **Possible values**: `AMAZON_BAZAAR`, `AMAZON_BUSINESS`, `AMAZON_EASY_SHIP`, `AMAZON_GLOBAL_STORE`, `AMAZON_HAUL`, `DELIVERY_BY_AMAZON`, `FBM_SHIP_PLUS`, `INVOICE_BY_AMAZON`, `IN_STORE_PICK_UP`, `PREMIUM`, `PREORDER`, `PRIME` */
             programs?: string[];
             recipient?: components["schemas"]["orders_2026-01-01_Recipient"];
             salesChannel: components["schemas"]["orders_2026-01-01_SalesChannel"];
@@ -25253,6 +25326,7 @@ export interface components {
             measurement?: components["schemas"]["orders_2026-01-01_Measurement"];
             /** @description A unique identifier for this specific item within the order. */
             orderItemId: string;
+            paymentApplication?: components["schemas"]["orders_2026-01-01_PaymentApplication"];
             proceeds?: components["schemas"]["orders_2026-01-01_ItemProceeds"];
             product: components["schemas"]["orders_2026-01-01_ItemProduct"];
             /** @description Special programs that apply specifically to this item within the order.
@@ -25263,6 +25337,8 @@ export interface components {
             /** @description The number of units of this item that the customer ordered. */
             quantityOrdered: number;
             tax?: components["schemas"]["orders_2026-01-01_ItemTax"];
+            /** @description Items that the customer traded in toward the purchase of this order item. Only present for orders in the Amazon Autos program, where the list is empty if the customer didn't trade anything in. For orders outside of Amazon Autos, this property isn't returned. */
+            tradeIns?: components["schemas"]["orders_2026-01-01_TradeIn"][];
         };
         /** @description Information about a physical shipping package, including tracking details. **Note:** Only available for merchant-fulfilled (FBM) orders. */
         "orders_2026-01-01_OrderPackage": {
@@ -25293,6 +25369,10 @@ export interface components {
         "orders_2026-01-01_OrderPayment": {
             /** @description A list of payment executions for the order. */
             paymentExecutions?: components["schemas"]["orders_2026-01-01_PaymentExecution"][];
+        };
+        /** @description Pre-fulfillment details for the order. Contains the order's current pre-fulfillment status. */
+        "orders_2026-01-01_OrderPreFulfillment": {
+            preFulfillmentStatus: components["schemas"]["orders_2026-01-01_PreFulfillmentStatus"];
         };
         /** @description The money that the seller receives from the sale of the order. */
         "orders_2026-01-01_OrderProceeds": {
@@ -25403,6 +25483,12 @@ export interface components {
             /** @description A token that can be used to fetch the next page of results. */
             nextToken?: string;
         };
+        /** @description The customer's payment application for an order item, including how they want to pay (such as `CASH`, `FINANCE`, or `LEASE`) and information about each applicant. Only available for orders in the Amazon Autos program. */
+        "orders_2026-01-01_PaymentApplication": {
+            /** @description The list of applicants on the payment application, including personally identifiable information (PII) such as name, email address, phone number, and address. */
+            applicants?: components["schemas"]["orders_2026-01-01_Applicant"][];
+            paymentPreferences?: components["schemas"]["orders_2026-01-01_PaymentPreferences"];
+        };
         /** @description Payment execution details for an order. */
         "orders_2026-01-01_PaymentExecution": {
             /** @description The unique identifier of the payment processor or acquiring bank that authorizes the payment.
@@ -25420,6 +25506,34 @@ export interface components {
             paymentAmount?: components["schemas"]["orders_2026-01-01_Money"];
             /** @description The payment method used for this payment execution (for example, CashOnDelivery, ConvenienceStore, CreditCard, Invoice, Pix, and so on). */
             paymentMethod?: string;
+        };
+        /** @description The customer's preferred payment type and payment terms for an order item. These are the preferences the customer stated at checkout, not terms approved by a lender. */
+        "orders_2026-01-01_PaymentPreferences": {
+            annualAllowedUsage?: components["schemas"]["orders_2026-01-01_UsageMeasurement"];
+            customerAnnualPercentRate?: components["schemas"]["orders_2026-01-01_Decimal"];
+            endOfTermValue?: components["schemas"]["orders_2026-01-01_Money"];
+            excessUsageRate?: components["schemas"]["orders_2026-01-01_Money"];
+            financeAmount?: components["schemas"]["orders_2026-01-01_Money"];
+            /** @description The finance term length, in months (for example, `48`). */
+            financeDuration?: number;
+            financingFeeAmount?: components["schemas"]["orders_2026-01-01_Money"];
+            initialPaymentAmount?: components["schemas"]["orders_2026-01-01_Money"];
+            /** @description The identifier code of the finance provider underwriting the agreement (for example, `BMWFS-UK`). */
+            lenderCode?: string;
+            monthlyPaymentAmount?: components["schemas"]["orders_2026-01-01_Money"];
+            /** @description The customer's preferred way to pay for the item.
+             *
+             *     - `CASH`: The customer pays for the purchase in full without a lender. Only `paymentType` is returned. Available in the US and UK.
+             *     - `HP` (Hire Purchase): The customer pays an initial deposit, followed by fixed monthly installments over an agreed term. Ownership transfers to the customer after the final payment. Available in the UK.
+             *     - `PCP` (Personal Contract Purchase): The customer pays smaller monthly installments than with `HP`, followed by a larger final payment at the end of the term. At the end of the term, the customer can pay the final payment to keep the vehicle, return the vehicle, or put any equity toward a new purchase. Available in the UK.
+             *     - `FINANCE`: The customer makes fixed payments over an agreed term. Ownership transfers to the customer after the final payment. Available in the US.
+             *     - `LEASE`: The customer pays to use the vehicle over an agreed term and returns it at the end. Ownership doesn't transfer. Available in the US.
+             *
+             *     **Possible values**: `CASH`, `HP`, `PCP`, `FINANCE`, `LEASE` */
+            paymentType: string;
+            representativeAnnualPercentRate?: components["schemas"]["orders_2026-01-01_Decimal"];
+            totalFinanceCost?: components["schemas"]["orders_2026-01-01_Money"];
+            totalPayableAmount?: components["schemas"]["orders_2026-01-01_Money"];
         };
         /** @description Information about Amazon Points awarded with an item purchase. */
         "orders_2026-01-01_PointsGranted": {
@@ -25441,6 +25555,11 @@ export interface components {
             /** @description Specific dates within the next 30 days when normal business hours do not apply. */
             exceptionDates?: components["schemas"]["orders_2026-01-01_ExceptionDate"][];
         };
+        /**
+         * @description The order's current pre-fulfillment status. Orders move from `PENDING` to `AWAITING_SELLER_ACTION`, and then to `ACKNOWLEDGED` or `REJECTED` based on the seller's response. Pre-fulfillment happens before fulfillment and is tracked separately from `fulfillment.fulfillmentStatus`.
+         * @enum {string}
+         */
+        "orders_2026-01-01_PreFulfillmentStatus": "PENDING" | "AWAITING_SELLER_ACTION" | "ACKNOWLEDGED" | "MODIFICATION_LOCKED" | "REJECTED";
         /** @description The inputs used to calculate a promise date. */
         "orders_2026-01-01_PromiseCalculationInputs": {
             transitTime?: components["schemas"]["orders_2026-01-01_TransitTimeInput"];
@@ -25500,6 +25619,39 @@ export interface components {
             endTime?: components["schemas"]["orders_2026-01-01_HourMinute"];
             startTime?: components["schemas"]["orders_2026-01-01_HourMinute"];
         };
+        /** @description Information about a single trade-in item submitted by the customer toward the purchase of an order item. Trade-ins are only present for orders in the Amazon Autos program. */
+        "orders_2026-01-01_TradeIn": {
+            condition?: components["schemas"]["orders_2026-01-01_TradeInCondition"];
+            product?: components["schemas"]["orders_2026-01-01_TradeInProduct"];
+            valuation?: components["schemas"]["orders_2026-01-01_TradeInValuation"];
+        };
+        /** @description Information about the physical condition and quality of a trade-in product. */
+        "orders_2026-01-01_TradeInCondition": {
+            /** @description Usage measurements for the trade-in product at the time of valuation. */
+            usageReadings?: components["schemas"]["orders_2026-01-01_UsageReading"][];
+        };
+        /** @description Contains details about the trade-in product. */
+        "orders_2026-01-01_TradeInProduct": {
+            /** @description The brand or manufacturer of the trade-in product. */
+            brand?: string;
+            /** @description Additional identifiers associated with the trade-in product. */
+            itemIdentifiers?: components["schemas"]["orders_2026-01-01_ItemIdentifier"][];
+            /** @description The model name of the trade-in product. */
+            modelName?: string;
+            /** @description The variant designation of the trade-in product. */
+            modelVariant?: string;
+            /** @description The model year of the trade-in product. */
+            modelYear?: string;
+        };
+        /** @description The financial appraisal details for a trade-in product. */
+        "orders_2026-01-01_TradeInValuation": {
+            /** @description The name of the lienholder. Present only when a loan payoff amount exists. */
+            lienholderName?: string;
+            loanPayoffAmount?: components["schemas"]["orders_2026-01-01_Money"];
+            valuationAmount?: components["schemas"]["orders_2026-01-01_Money"];
+            /** @description The URL to the complete valuation report. */
+            valuationUrl?: string;
+        };
         /** @description The carrier data that determined the transit time, and the source that supplied the data. */
         "orders_2026-01-01_TransitTimeInput": {
             /** @description The source of the transit time data.
@@ -25517,6 +25669,24 @@ export interface components {
             carrier?: string;
             /** @description The shipping service. For example, `SEDEX`. */
             shippingService?: string;
+        };
+        /** @description Specifies the unit of measure and quantity for a usage reading that indicates how much an item has been used. */
+        "orders_2026-01-01_UsageMeasurement": {
+            /**
+             * @description The specific unit of measurement used to quantify this usage reading.
+             * @enum {string}
+             */
+            unit: "MILES" | "KILOMETERS" | "PERCENT" | "COUNT";
+            /** @description The numerical quantity or amount of the usage reading in the specified unit. */
+            value: number;
+        };
+        /** @description A single usage measurement for the trade-in product. */
+        "orders_2026-01-01_UsageReading": {
+            measurement: components["schemas"]["orders_2026-01-01_UsageMeasurement"];
+            /** @description The type of usage measurement.
+             *
+             *     **Possible values**: `ODOMETER`, `BATTERY_HEALTH`, `CHARGE_CYCLES` */
+            type: string;
         };
         /** @description The shipping address for the order. */
         ordersV0_Address: {
@@ -33273,13 +33443,6 @@ export interface components {
          * @enum {string}
          */
         "transfers_2024-06-01_PaymentMethodType": "BANK_ACCOUNT" | "CARD" | "SELLER_WALLET";
-        /**
-         * @description The list of payment method types that are present.
-         * @example [
-         *       "BANK_ACCOUNT, CARD"
-         *     ]
-         */
-        "transfers_2024-06-01_PaymentMethodTypeList": components["schemas"]["transfers_2024-06-01_PaymentMethodType"][];
         /** @description All the information related to a payout. */
         "transfers_2024-06-01_Payout": {
             /** @description The last few digits of the payment instrument. May be omitted when the configured payment instrument is invalid. */
@@ -35738,7 +35901,7 @@ export interface components {
             /** @description The state or region where person, business or institution is located. */
             stateOrRegion?: string;
         };
-        /** @description Indicates the carrier details and their contact informations */
+        /** @description Indicates the carrier details and their contact information. */
         vendorShipments_CarrierDetails: {
             /** @description Code that identifies the carrier for the shipment. The Standard Carrier Alpha Code (SCAC) is a unique two to four letter code used to identify a carrier. Carrier SCAC codes are assigned and maintained by the NMFTA (National Motor Freight Association). */
             code?: string;
@@ -35768,14 +35931,14 @@ export interface components {
         vendorShipments_CartonReferenceDetails: {
             /** @description Pallet level carton count is mandatory for single item pallet and optional for mixed item pallet. */
             cartonCount?: number;
-            /** @description Array of reference numbers for the carton that are part of this pallet/shipment. Please provide the cartonSequenceNumber from the 'cartons' segment to refer to that carton's details here. */
+            /** @description Array of reference numbers for the cartons that are part of this pallet or shipment. Provide the `cartonSequenceNumber` from the 'cartons' segment to refer to that carton's details here. */
             cartonReferenceNumbers: string[];
         };
         /** @description Transport Request pickup date from Vendor Warehouse by Buyer */
         vendorShipments_CollectFreightPickupDetails: {
             /**
              * Format: date-time
-             * @description Date on which the carrier is being scheduled to pickup items from vendor warehouse by Byer used for WePay/Collect vendors.
+             * @description Date on which the carrier is being scheduled to pickup items from vendor warehouse by the buyer used for WePay/Collect vendors.
              */
             carrierAssignmentDate?: string;
             /**
@@ -35802,7 +35965,7 @@ export interface components {
         /** @description Carton/Pallet level details for the item. */
         vendorShipments_ContainerItem: {
             itemDetails?: components["schemas"]["vendorShipments_ItemDetails"];
-            /** @description The reference number for the item. Please provide the itemSequenceNumber from the 'items' segment to refer to that item's details here. */
+            /** @description The reference number for the item. Provide the `itemSequenceNumber` from the 'items' segment to refer to that item's details here. */
             itemReference: string;
             shippedQuantity: components["schemas"]["vendorShipments_ItemQuantity"];
         };
@@ -35834,7 +35997,7 @@ export interface components {
             /** @description A list of containers shipped */
             containerSequenceNumber?: string;
         };
-        /** @description A decimal number with no loss of precision. Useful when precision loss is unacceptable, as with currencies. Follows RFC7159 for number representation. <br>**Pattern** : `^-?(0|([1-9]\d*))(\.\d+)?([eE][+-]?\d+)?$`. */
+        /** @description A decimal number with no loss of precision. Useful when precision loss is unacceptable, as with currencies. Follows RFC7159 for number representation. <br>**Pattern** : `^-?(0|([1-9]\\d*))(\\.\\d+)?([eE][+-]?\\d+)?$`. */
         vendorShipments_Decimal: string;
         /** @description Physical dimensional measurements of a container. */
         vendorShipments_Dimensions: {
@@ -35868,7 +36031,7 @@ export interface components {
         };
         /** @description A list of error responses returned when a request is unsuccessful. */
         vendorShipments_ErrorList: components["schemas"]["vendorShipments_Error"][];
-        /** @description Expiry refers to the collection of dates required  for certain items. These could be either expiryDate or mfgDate and expiryAfterDuration. These are mandatory for perishable items. */
+        /** @description Expiry refers to the collection of dates required for certain items. These could be either expiryDate or mfgDate and expiryAfterDuration. These are mandatory for perishable items. */
         vendorShipments_Expiry: {
             expiryAfterDuration?: components["schemas"]["vendorShipments_Duration"];
             /**
@@ -35882,12 +36045,12 @@ export interface components {
              */
             manufacturerDate?: string;
         };
-        /** @description The response schema for the GetShipmentDetails operation. */
+        /** @description The errors response schema for the `GetShipmentDetails` operation. */
         vendorShipments_GetShipmentDetailsResponse: {
             errors?: components["schemas"]["vendorShipments_ErrorList"];
             payload?: components["schemas"]["vendorShipments_ShipmentDetails"];
         };
-        /** @description The response schema for the GetShipmentLabels operation. */
+        /** @description The errors response schema for the `GetShipmentLabels` operation. */
         vendorShipments_GetShipmentLabels: {
             errors?: components["schemas"]["vendorShipments_ErrorList"];
             payload?: components["schemas"]["vendorShipments_TransportationLabels"];
@@ -35934,7 +36097,7 @@ export interface components {
             /** @description The vendor selected product identification of the item. Should be the same as was sent in the purchase order. */
             vendorProductIdentifier?: string;
         };
-        /** @description Item details for be provided for every item in shipment at either the item or carton or pallet level, whichever is appropriate. */
+        /** @description Item details to be provided for every item in shipment at either the item or carton or pallet level, whichever is appropriate. */
         vendorShipments_ItemDetails: {
             /** @description The two-character country code for the country where the product was manufactured or originates. Use ISO 3166-1 alpha-2 format. */
             countryOfOrigin?: string;
@@ -35960,7 +36123,7 @@ export interface components {
         };
         /** @description Details of item quantity. */
         vendorShipments_ItemQuantity: {
-            /** @description Amount of units shipped for a specific item at a shipment level. If the item is present only in certain cartons or pallets within the shipment, please provide this at the appropriate carton or pallet level. */
+            /** @description Amount of units shipped for a specific item at a shipment level. If the item is present only in certain cartons or pallets within the shipment, provide this at the appropriate carton or pallet level. */
             amount: number;
             totalWeight?: components["schemas"]["vendorShipments_TotalWeight"];
             /**
@@ -35971,7 +36134,7 @@ export interface components {
             /** @description The case size, in the event that we ordered using cases. Otherwise, 1. */
             unitSize?: number;
         };
-        /** @description Label details as part of the transport label response */
+        /** @description Label details included in the transport label response. */
         vendorShipments_LabelData: {
             /** @description Unique identification of the carrier. */
             carrierCode?: string;
@@ -36002,7 +36165,7 @@ export interface components {
             /** @description Three digit currency code in ISO 4217 format. */
             currencyCode: string;
         };
-        /** @description Item details for be provided for every item in shipment at either the item or carton or pallet level, whichever is appropriate. */
+        /** @description Item details to be provided for every item in shipment at either the item or carton or pallet level, whichever is appropriate. */
         vendorShipments_PackageItemDetails: {
             expiry?: components["schemas"]["vendorShipments_Expiry"];
             /** @description The batch or lot number associates an item with information the manufacturer considers relevant for traceability of the trade item to which the Element String is applied. The data may refer to the trade item itself or to items contained. This field is mandatory for all perishable items. */
@@ -36023,7 +36186,7 @@ export interface components {
         };
         /** @description The pagination elements required to retrieve the remaining data. */
         vendorShipments_Pagination: {
-            /** @description A generated string used to pass information to your next request. If NextToken is returned, pass the value of NextToken to the next request. If NextToken is not returned, there are no more shipment items to return. */
+            /** @description A generated string used to pass information to your next request. If `nextToken` is returned, pass the value of the `nextToken` to the next request. If `nextToken` is not returned, there are no more shipment items to return. */
             nextToken?: string;
         };
         /** @description Details of the Pallet/Tare being shipped. */
@@ -36065,7 +36228,7 @@ export interface components {
             items?: components["schemas"]["vendorShipments_PurchaseOrderItems"][];
             /**
              * Format: date-time
-             * @description Purchase order numbers involved in this shipment, list all the PO that are involved as part of this shipment.
+             * @description The date the purchase order was placed in ISO 8601 date-time format.
              */
             purchaseOrderDate?: string;
             /** @description Purchase order numbers involved in this shipment, list all the PO that are involved as part of this shipment. */
@@ -36091,7 +36254,7 @@ export interface components {
         };
         /** @description A list of one or more shipments with respective details. */
         vendorShipments_Shipment: {
-            /** @description The buyer Reference Number is a unique identifier generated by buyer for all Collect/WePay shipments when you submit a transportation request. This field is mandatory for Collect/WePay shipments. */
+            /** @description The unique identifier generated by the buyer for all Collect/WePay shipments when you submit a transportation request. This field is mandatory for Collect/WePay shipments. */
             buyerReferenceNumber?: string;
             collectFreightPickupDetails?: components["schemas"]["vendorShipments_CollectFreightPickupDetails"];
             /** @description A list of the items in this transportation and their associated inner container details. If any of the item detail fields are common at a carton or a pallet level, provide them at the corresponding carton or pallet level. */
@@ -36109,21 +36272,21 @@ export interface components {
             importDetails?: components["schemas"]["vendorShipments_ImportDetails"];
             /**
              * Format: date-time
-             * @description The date and time of the package label created for the shipment by buyer.
+             * @description The date and time of the package label created for the shipment by the buyer.
              */
             packageLabelCreateDate?: string;
-            /** @description Indicates the purchase orders involved for the transportation request. This group is an array create 1 for each PO and list their corresponding items. This information is used for deciding the route,truck allocation and storage efficiently. This is a mandatory information for Buyer performing transportation from vendor warehouse (WePay/Collect) */
+            /** @description Indicates the purchase orders involved in the transportation request. This is an array; create one entry for each purchase order and list its corresponding items. This information is used to plan the route, truck allocation, and storage efficiently. It is required when the buyer performs transportation from the vendor warehouse (WePay/Collect). */
             purchaseOrders?: components["schemas"]["vendorShipments_PurchaseOrders"][];
             sellingParty: components["schemas"]["vendorShipments_PartyIdentification"];
             shipFromParty: components["schemas"]["vendorShipments_PartyIdentification"];
             /**
              * Format: date-time
-             * @description The date and time of the departure of the shipment from the vendor's location. Vendors are requested to send ASNs within 30 minutes of departure from their warehouse/distribution center or at least 6 hours prior to the appointment time at the Buyer destination warehouse, whichever is sooner. Shipped date mentioned in the shipment confirmation should not be in the future.
+             * @description The date and time of the departure of the shipment from the vendor's location. Should not be in the future. Vendors send the ASN within 30 minutes of the departure from their warehouse or distribution center, or at least 6 hours prior to the appointment time at the buyer destination warehouse, whichever is sooner.
              */
             shipmentConfirmDate?: string;
             /**
              * Format: date-time
-             * @description The date and time of the shipment request created by vendor.
+             * @description The date and time of the shipment request created by the vendor.
              */
             shipmentCreateDate?: string;
             /**
@@ -36132,7 +36295,7 @@ export interface components {
              */
             shipmentFreightTerm?: "Collect" | "Prepaid";
             shipmentMeasurements?: components["schemas"]["vendorShipments_TransportShipmentMeasurements"];
-            /** @description Indicates the list of current shipment status details and when the last update was received from carrier this is available on shipment Details response. */
+            /** @description A list of shipment status details, including the timestamp of the last carrier update. */
             shipmentStatusDetails?: components["schemas"]["vendorShipments_ShipmentStatusDetails"][];
             shipToParty: components["schemas"]["vendorShipments_PartyIdentification"];
             /**
@@ -36141,23 +36304,23 @@ export interface components {
              */
             transactionDate: string;
             /**
-             * @description Indicates the type of transportation request (for example, `New` or `Cancel`). Each `transactionType` has a unique set of operations and there are corresponding details to be populated for each operation.
+             * @description Indicates the type of transportation request (for example, `New` or `Cancel`). Each `transactionType` has a unique set of operations with corresponding details for each operation.
              * @enum {string}
              */
             transactionType: "New" | "Cancel";
             transportationDetails?: components["schemas"]["vendorShipments_TransportationDetails"];
-            /** @description Unique Transportation ID created by Vendor (Should not be used over the last 365 days). */
+            /** @description Unique transportation identifier created by the vendor (Should not be used over the last 365 days). */
             vendorShipmentIdentifier: string;
         };
         /** @description A list of one or more shipment confirmations. */
         vendorShipments_ShipmentConfirmation: {
-            /** @description The Amazon Reference Number is a unique identifier generated by Amazon for all Collect/WePay shipments when you submit  a routing request. This field is mandatory for Collect/WePay shipments. */
+            /** @description The unique identifier generated by Amazon for all Collect/WePay shipments when you submit a routing request. This field is mandatory for Collect/WePay shipments. */
             amazonReferenceNumber?: string;
             /** @description A list of the cartons in this shipment. */
             cartons?: components["schemas"]["vendorShipments_Carton"][];
             /**
              * Format: date-time
-             * @description The date and time on which the shipment is estimated to reach buyer's warehouse. It needs to be an estimate based on the average transit time between ship from location and the destination. The exact appointment time will be provided by the buyer and is potentially not known when creating the shipment confirmation.
+             * @description The date and time on which the shipment is estimated to reach the buyer's warehouse. It needs to be an estimate based on the average transit time between ship from location and the destination. The exact appointment time will be provided by the buyer and is potentially not known when creating the shipment confirmation.
              */
             estimatedDeliveryDate?: string;
             importDetails?: components["schemas"]["vendorShipments_ImportDetails"];
@@ -36171,11 +36334,11 @@ export interface components {
              */
             shipmentConfirmationDate: string;
             /**
-             * @description Indicates if this shipment confirmation is the initial confirmation, or intended to replace an already posted shipment confirmation. If replacing an existing shipment confirmation, be sure to provide the identical shipmentIdentifier and sellingParty information as in the previous confirmation.
+             * @description Indicates if this shipment confirmation is the initial confirmation, or intended to replace an already posted shipment confirmation. If replacing an existing shipment confirmation, provide the identical `shipmentIdentifier` and `sellingParty` information as the original.
              * @enum {string}
              */
             shipmentConfirmationType: "Original" | "Replace";
-            /** @description Unique shipment ID (not used over the last 365 days). */
+            /** @description Unique shipment identifier (not used over the last 365 days). */
             shipmentIdentifier: string;
             shipmentMeasurements?: components["schemas"]["vendorShipments_ShipmentMeasurements"];
             /**
@@ -36198,7 +36361,7 @@ export interface components {
             shipToParty: components["schemas"]["vendorShipments_PartyIdentification"];
             transportationDetails?: components["schemas"]["vendorShipments_TransportationDetailsForShipmentConfirmation"];
         };
-        /** @description The request schema for the GetShipmentDetails operation. */
+        /** @description The request schema for the `GetShipmentDetails` operation. */
         vendorShipments_ShipmentDetails: {
             pagination?: components["schemas"]["vendorShipments_Pagination"];
             /** @description A list of one or more shipments with underlying details. */
@@ -36208,7 +36371,7 @@ export interface components {
         vendorShipments_ShipmentInformation: {
             /** @description The buyer reference number is a unique identifier generated by the buyer for all Collect and WePay shipments. */
             buyerReferenceNumber?: string;
-            /** @description Unique Id with  which  the shipment can be tracked for Small Parcels. */
+            /** @description Unique Id with which the shipment can be tracked for Small Parcels. */
             masterTrackingId?: string;
             shipFromParty?: components["schemas"]["vendorShipments_PartyIdentification"];
             /**
@@ -36220,7 +36383,7 @@ export interface components {
             /** @description Number of Labels that are created as part of this shipment. */
             totalLabelCount?: number;
             vendorDetails?: components["schemas"]["vendorShipments_VendorDetails"];
-            /** @description Vendor Warehouse ID from where the shipment is scheduled to be picked up by buyer / Carrier. */
+            /** @description Vendor warehouse ID from which the shipment is scheduled to be picked up by the buyer or carrier. */
             warehouseId?: string;
         };
         /** @description Shipment measurement details. */
@@ -36264,7 +36427,7 @@ export interface components {
             functionCode: "PortOfDischarge" | "FreightPayableAt" | "PortOfLoading";
             locationIdentification?: components["schemas"]["vendorShipments_Location"];
         };
-        /** @description The request schema for the SubmitShipmentConfirmations operation. */
+        /** @description The request schema for the `SubmitShipmentConfirmations` operation. */
         vendorShipments_SubmitShipmentConfirmationsRequest: {
             /** @description A list of one or more shipment confirmations. */
             shipmentConfirmations?: components["schemas"]["vendorShipments_ShipmentConfirmation"][];
@@ -36274,7 +36437,7 @@ export interface components {
             errors?: components["schemas"]["vendorShipments_ErrorList"];
             payload?: components["schemas"]["vendorShipments_TransactionReference"];
         };
-        /** @description The request schema for the SubmitShipments operation. */
+        /** @description The request schema for the `SubmitShipments` operation. */
         vendorShipments_SubmitShipments: {
             /** @description A list of one or more shipments with underlying details. */
             shipments?: components["schemas"]["vendorShipments_Shipment"][];
@@ -36305,7 +36468,7 @@ export interface components {
         };
         /** @description Transportation details for this shipment. */
         vendorShipments_TransportationDetails: {
-            /** @description The Bill of Lading (BOL) number is a unique number assigned to each shipment of goods by the vendor or shipper during the creation of the Bill of Lading. This number must be unique for every shipment and cannot be a date/time or single character. The BOL numer is mandatory in Shipment Confirmation message for FTL and LTL shipments, and must match the paper BOL provided with the shipment. Instead of BOL, an alternative reference number (like Delivery Note Number) for the shipment can also be sent in this field. */
+            /** @description The Bill of Lading (BOL) number is a unique number assigned to each shipment of goods by the vendor or shipper during the creation of the Bill of Lading. This number must be unique for every shipment and cannot be a date/time or single character. The BOL number is mandatory in Shipment Confirmation message for FTL and LTL shipments, and must match the paper BOL provided with the shipment. Instead of BOL, an alternative reference number (like Delivery Note Number) for the shipment can also be sent in this field. */
             billOfLadingNumber?: string;
             carrierDetails?: components["schemas"]["vendorShipments_CarrierDetails"];
             /**
@@ -36336,11 +36499,11 @@ export interface components {
         };
         /** @description Transportation details for this shipment. */
         vendorShipments_TransportationDetailsForShipmentConfirmation: {
-            /** @description The Bill of Lading (BOL) number is a unique number assigned to each shipment of goods by the vendor or shipper during the creation of the Bill of Lading. This number must be unique for every shipment and cannot be a date/time or single character. The BOL numer is mandatory in Shipment Confirmation message for FTL and LTL shipments, and must match the paper BOL provided with the shipment. Instead of BOL, an alternative reference number (like Delivery Note Number) for the shipment can also be sent in this field. */
+            /** @description The Bill of Lading (BOL) number is a unique number assigned to each shipment of goods by the vendor or shipper during the creation of the Bill of Lading. This number must be unique for every shipment and cannot be a date/time or single character. The BOL number is mandatory in Shipment Confirmation message for FTL and LTL shipments, and must match the paper BOL provided with the shipment. Instead of BOL, an alternative reference number (like Delivery Note Number) for the shipment can also be sent in this field. */
             billOfLadingNumber?: string;
             /** @description Code that identifies the carrier for the shipment. The Standard Carrier Alpha Code (SCAC) is a unique two to four letter code used to identify a carrier. Carrier SCAC codes are assigned and maintained by the NMFTA (National Motor Freight Association). This field is mandatory for US, CA, MX shipment confirmations. */
             carrierScac?: string;
-            /** @description The field also known as PRO number is a unique number assigned by the carrier. It is used to identify and track the shipment that goes out for delivery. This field is mandatory for UA, CA, MX shipment confirmations. */
+            /** @description The field also known as PRO number is a unique number assigned by the carrier. It is used to identify and track the shipment that goes out for delivery. This field is mandatory for US, CA, MX shipment confirmations. */
             carrierShipmentReferenceNumber?: string;
             /**
              * @description The mode of transportation for this shipment.
@@ -36348,10 +36511,10 @@ export interface components {
              */
             transportationMode?: "Road" | "Air" | "Ocean";
         };
-        /** @description The request schema for the GetShipmentLabels operation. */
+        /** @description The request schema for the `GetShipmentLabels` operation. */
         vendorShipments_TransportationLabels: {
             pagination?: components["schemas"]["vendorShipments_Pagination"];
-            /** @description A list of one or more ShipmentLabels. */
+            /** @description A list of one or more shipment labels. */
             transportLabels?: components["schemas"]["vendorShipments_TransportLabel"][];
         };
         /** @description A list of one or more ShipmentLabels. */
@@ -36376,10 +36539,10 @@ export interface components {
             /** @description Total number of Stackable Pallets present in the shipment. */
             totalPalletStackable?: number;
         };
-        /** @description Vendor Details as part of Label response. */
+        /** @description Vendor details included in the label response. */
         vendorShipments_VendorDetails: {
             sellingParty?: components["schemas"]["vendorShipments_PartyIdentification"];
-            /** @description Unique vendor shipment id which is not used in last 365 days */
+            /** @description Unique vendor shipment ID that has not been used in the last 365 days. */
             vendorShipmentIdentifier?: string;
         };
         /** @description The volume of the shipment. */
@@ -42591,7 +42754,7 @@ export interface operations {
             };
         };
     };
-    "catalogItems_2020-12-01_searchCatalogItems": {
+    searchCatalogItems: {
         parameters: {
             query: {
                 /**
@@ -42768,7 +42931,7 @@ export interface operations {
             };
         };
     };
-    "catalogItems_2020-12-01_getCatalogItem": {
+    getCatalogItem: {
         parameters: {
             query: {
                 /**
@@ -42918,7 +43081,7 @@ export interface operations {
             };
         };
     };
-    searchCatalogItems: {
+    "catalogItems_2022-04-01_searchCatalogItems": {
         parameters: {
             query: {
                 /**
@@ -43092,7 +43255,7 @@ export interface operations {
             };
         };
     };
-    getCatalogItem: {
+    "catalogItems_2022-04-01_getCatalogItem": {
         parameters: {
             query: {
                 /**
@@ -51478,7 +51641,7 @@ export interface operations {
             };
         };
     };
-    shipmentInvoicingV0_submitInvoice: {
+    submitInvoice: {
         parameters: {
             query?: never;
             header?: never;
@@ -53099,7 +53262,7 @@ export interface operations {
             };
         };
     };
-    getInvoice: {
+    "financesInvoices_2026-06-25_getInvoice": {
         parameters: {
             query: {
                 /**
@@ -54747,7 +54910,7 @@ export interface operations {
             };
         };
     };
-    getTransaction: {
+    "sellerWallet_2024-03-01_getTransaction": {
         parameters: {
             query: {
                 /**
@@ -56935,7 +57098,7 @@ export interface operations {
             };
         };
     };
-    cancelOrder: {
+    "fulfillmentOutbound_2026-07-04_cancelOrder": {
         parameters: {
             query?: never;
             header?: {
@@ -63059,7 +63222,7 @@ export interface operations {
             };
         };
     };
-    putListingsItem: {
+    "listingsItems_2020-09-01_putListingsItem": {
         parameters: {
             query: {
                 /**
@@ -63198,7 +63361,7 @@ export interface operations {
             };
         };
     };
-    deleteListingsItem: {
+    "listingsItems_2020-09-01_deleteListingsItem": {
         parameters: {
             query: {
                 /**
@@ -63332,7 +63495,7 @@ export interface operations {
             };
         };
     };
-    patchListingsItem: {
+    "listingsItems_2020-09-01_patchListingsItem": {
         parameters: {
             query: {
                 /**
@@ -63829,7 +63992,7 @@ export interface operations {
             };
         };
     };
-    "listingsItems_2021-08-01_putListingsItem": {
+    putListingsItem: {
         parameters: {
             query: {
                 /**
@@ -63963,7 +64126,7 @@ export interface operations {
             };
         };
     };
-    "listingsItems_2021-08-01_deleteListingsItem": {
+    deleteListingsItem: {
         parameters: {
             query: {
                 /**
@@ -64082,7 +64245,7 @@ export interface operations {
             };
         };
     };
-    "listingsItems_2021-08-01_patchListingsItem": {
+    patchListingsItem: {
         parameters: {
             query: {
                 /**
@@ -66546,7 +66709,7 @@ export interface operations {
             };
         };
     };
-    merchantFulfillmentV0_createShipment: {
+    createShipment: {
         parameters: {
             query?: never;
             header?: never;
@@ -66764,7 +66927,7 @@ export interface operations {
             };
         };
     };
-    merchantFulfillmentV0_cancelShipment: {
+    cancelShipment: {
         parameters: {
             query?: never;
             header?: never;
@@ -68416,6 +68579,141 @@ export interface operations {
                 headers: {
                     /** @description Your rate limit (requests per second) for this operation. */
                     "x-amzn-RateLimit-Limit"?: string;
+                    /** @description Unique request reference identifier. */
+                    "x-amzn-RequestId"?: string;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["orders_2026-01-01_ErrorList"];
+                };
+            };
+            /** @description Indicates that access to the resource is forbidden. Possible reasons include Access Denied, Unauthorized, Expired Token, or Invalid Signature. */
+            403: {
+                headers: {
+                    /** @description Unique request reference identifier. */
+                    "x-amzn-RequestId"?: string;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["orders_2026-01-01_ErrorList"];
+                };
+            };
+            /** @description The resource specified does not exist. */
+            404: {
+                headers: {
+                    /** @description Your rate limit (requests per second) for this operation. */
+                    "x-amzn-RateLimit-Limit"?: string;
+                    /** @description Unique request reference identifier. */
+                    "x-amzn-RequestId"?: string;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["orders_2026-01-01_ErrorList"];
+                };
+            };
+            /** @description The request size exceeded the maximum accepted size. */
+            413: {
+                headers: {
+                    /** @description Unique request reference identifier. */
+                    "x-amzn-RequestId"?: string;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["orders_2026-01-01_ErrorList"];
+                };
+            };
+            /** @description The request payload is in an unsupported format. */
+            415: {
+                headers: {
+                    /** @description Unique request reference identifier. */
+                    "x-amzn-RequestId"?: string;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["orders_2026-01-01_ErrorList"];
+                };
+            };
+            /** @description The frequency of requests was greater than allowed. */
+            429: {
+                headers: {
+                    /** @description Unique request reference identifier. */
+                    "x-amzn-RequestId"?: string;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["orders_2026-01-01_ErrorList"];
+                };
+            };
+            /** @description An unexpected condition occurred that prevented the server from fulfilling the request. */
+            500: {
+                headers: {
+                    /** @description Unique request reference identifier. */
+                    "x-amzn-RequestId"?: string;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["orders_2026-01-01_ErrorList"];
+                };
+            };
+            /** @description Temporary overloading or maintenance of the server. */
+            503: {
+                headers: {
+                    /** @description Unique request reference identifier. */
+                    "x-amzn-RequestId"?: string;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["orders_2026-01-01_ErrorList"];
+                };
+            };
+        };
+    };
+    cancelOrder: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                /** @description An Amazon-defined order identifier. */
+                orderId: string;
+            };
+            cookie?: never;
+        };
+        /** @description The request body of the `cancelOrder` operation, which includes the reason for the cancellation. */
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["orders_2026-01-01_CancelOrderRequest"];
+            };
+        };
+        responses: {
+            /** @description Success. */
+            202: {
+                headers: {
+                    /** @description Your rate limit (requests per second) for this operation. */
+                    "x-amzn-RateLimit-Limit"?: string;
+                    /** @description Unique request reference identifier. */
+                    "x-amzn-RequestId"?: string;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": unknown;
+                };
+            };
+            /** @description Request has missing or invalid parameters and cannot be parsed. */
+            400: {
+                headers: {
+                    /** @description Your rate limit (requests per second) for this operation. */
+                    "x-amzn-RateLimit-Limit"?: string;
+                    /** @description Unique request reference identifier. */
+                    "x-amzn-RequestId"?: string;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["orders_2026-01-01_ErrorList"];
+                };
+            };
+            /** @description The request's Authorization header is not formatted correctly or does not contain a valid token. */
+            401: {
+                headers: {
                     /** @description Unique request reference identifier. */
                     "x-amzn-RequestId"?: string;
                     [name: string]: unknown;
@@ -75360,7 +75658,7 @@ export interface operations {
             };
         };
     };
-    createShipment: {
+    shipping_createShipment: {
         parameters: {
             query?: never;
             header?: never;
@@ -77782,7 +78080,7 @@ export interface operations {
             };
         };
     };
-    cancelShipment: {
+    shippingV2_cancelShipment: {
         parameters: {
             query?: never;
             header?: {
@@ -81458,7 +81756,7 @@ export interface operations {
             };
         };
     };
-    "InvoicesApiModel_2024-06-19_getInvoice": {
+    getInvoice: {
         parameters: {
             query: {
                 /** @description The marketplace from which you want the invoice. */
@@ -82892,7 +83190,7 @@ export interface operations {
             };
         };
     };
-    submitInvoice: {
+    vendorDirectFulfillmentPaymentsV1_submitInvoice: {
         parameters: {
             query?: never;
             header?: never;
@@ -85673,7 +85971,7 @@ export interface operations {
             };
         };
     };
-    "vendorDirectFulfillmentTransactions_2021-12-28_getTransactionStatus": {
+    getTransactionStatus: {
         parameters: {
             query?: never;
             header?: never;
@@ -85792,7 +86090,7 @@ export interface operations {
             };
         };
     };
-    getTransactionStatus: {
+    vendorDirectFulfillmentTransactionsV1_getTransactionStatus: {
         parameters: {
             query?: never;
             header?: never;
@@ -86659,53 +86957,53 @@ export interface operations {
     GetShipmentDetails: {
         parameters: {
             query?: {
-                /** @description Get Shipment Details by passing buyer Reference ID */
+                /** @description Filters results to shipments with the specified buyer reference identifier. */
                 buyerReferenceNumber?: string;
-                /** @description Get Shipping Details based on buyer warehouse code. This value should be same as 'shipToParty.partyId' in the Shipment. */
+                /** @description Filters results to shipments with the specified buyer warehouse code. This value should be same as 'shipToParty.partyId' in the shipment. */
                 buyerWarehouseCode?: string;
-                /** @description Get Shipment Details that became available after this timestamp will be included in the result. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments that became available after the specified date-time. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 createdAfter?: string;
-                /** @description Get Shipment Details that became available before this timestamp will be included in the result. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments that became available before the specified date-time. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 createdBefore?: string;
-                /** @description Get Shipment Details by passing Current shipment status. */
+                /** @description Filters results to shipments with the specified shipment status. */
                 currentShipmentStatus?: string;
-                /** @description Get Shipment Details by passing Estimated Delivery Date After. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments with an estimated delivery date after the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 estimatedDeliveryAfter?: string;
-                /** @description Get Shipment Details by passing Estimated Delivery Date Before. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments with an estimated delivery date before the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 estimatedDeliveryBefore?: string;
-                /** @description The limit to the number of records returned. Default value is 50 records. */
+                /** @description The limit to the number of records returned. The default value is 50 records. */
                 limit?: number;
                 /** @description Used for pagination when there are more shipments than the specified result size limit. */
                 nextToken?: string;
-                /** @description Get Shipment Details by passing Package label create Date After by buyer. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments with a buyer-created package label date after the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 packageLabelCreatedAfter?: string;
-                /** @description Get Shipment Details by passing Package label create Date by buyer. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments with a buyer-created package label date before the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 packageLabelCreatedBefore?: string;
-                /** @description Get Shipment Details by passing After Requested pickup date. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments with a requested pickup date after the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 requestedPickUpAfter?: string;
-                /** @description Get Shipment Details by passing Before Requested pickup date. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments with a requested pickup date before the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 requestedPickUpBefore?: string;
-                /** @description Get Shipment Details by passing After Scheduled pickup date. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments with a scheduled pickup date after the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 scheduledPickUpAfter?: string;
-                /** @description Get Shipment Details by passing Before scheduled pickup date. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments with a scheduled pickup date before the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 scheduledPickUpBefore?: string;
-                /** @description Get Shipping Details based on vendor warehouse code. This value should be same as 'sellingParty.partyId' in the Shipment. */
+                /** @description Filters results to shipments with the specified vendor warehouse code. This value should be same as 'sellingParty.partyId' in the shipment. */
                 sellerWarehouseCode?: string;
-                /** @description Get Shipment Details by passing Shipment confirmed create Date After. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments with a confirmation date after the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 shipmentConfirmedAfter?: string;
-                /** @description Get Shipment Details by passing Shipment confirmed create Date Before. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments with a confirmation date before the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 shipmentConfirmedBefore?: string;
-                /** @description Get Shipment Details by passing Shipment Delivery Date After. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments with a shipment delivery date after the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 shipmentDeliveryAfter?: string;
-                /** @description Get Shipment Details by passing Shipment Delivery Date Before. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments with a shipment delivery date before the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 shipmentDeliveryBefore?: string;
-                /** @description Get Shipment Details by passing Shipped Date After. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments shipped after the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 shippedAfter?: string;
-                /** @description Get Shipment Details by passing Shipped Date Before. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
+                /** @description Filters results to shipments shipped before the specified value. Must be in <a href='https://developer-docs.amazon.com/sp-api/docs/iso-8601'>ISO 8601</a> format. */
                 shippedBefore?: string;
                 /** @description Sort in ascending or descending order by purchase order creation date. */
                 sortOrder?: "ASC" | "DESC";
-                /** @description Get Shipment Details by passing Vendor Shipment ID */
+                /** @description Filters results to shipments with the specified vendor shipment identifier. */
                 vendorShipmentIdentifier?: string;
             };
             header?: never;
@@ -86828,7 +87126,7 @@ export interface operations {
             path?: never;
             cookie?: never;
         };
-        /** @description A request to submit shipment request. */
+        /** @description A request to submit a shipment request. */
         requestBody: {
             content: {
                 "application/json": components["schemas"]["vendorShipments_SubmitShipments"];
@@ -86945,21 +87243,21 @@ export interface operations {
     GetShipmentLabels: {
         parameters: {
             query?: {
-                /** @description Get Shipment labels by passing buyer reference number. */
+                /** @description Filters results to shipment labels with the specified buyer reference number. */
                 buyerReferenceNumber?: string;
-                /** @description Shipment labels created after this time will be included in the result. This field must be in [ISO 8601](https://developer-docs.amazon.com/sp-api/docs/iso-8601) datetime format. */
+                /** @description Filters results to shipment labels created after the specified value. This field must be in [ISO 8601](https://developer-docs.amazon.com/sp-api/docs/iso-8601) date-time format. */
                 labelCreatedAfter?: string;
-                /** @description Shipment labels created before this time will be included in the result. This field must be in [ISO 8601](https://developer-docs.amazon.com/sp-api/docs/iso-8601) datetime format. */
+                /** @description Filters results to shipment labels created before the specified value. This field must be in [ISO 8601](https://developer-docs.amazon.com/sp-api/docs/iso-8601) date-time format. */
                 labelCreatedBefore?: string;
                 /** @description The limit to the number of records returned. Default value is 50 records. */
                 limit?: number;
                 /** @description A token that you use to retrieve the next page of results. The response includes `nextToken` when the number of results exceeds the specified `pageSize` value. To get the next page of results, call the operation with this token and include the same arguments as the call that produced the token. To get a complete list, call this operation until `nextToken` is null. Note that this operation can return empty pages. */
                 nextToken?: string;
-                /** @description Get Shipping labels based on vendor warehouse code. This value must be same as the `sellingParty.partyId` in the shipment. */
+                /** @description Filters results to shipment labels with the specified vendor warehouse code. This value must be same as the `sellingParty.partyId` in the shipment. */
                 sellerWarehouseCode?: string;
                 /** @description Sort the list by shipment label creation date in ascending or descending order. */
                 sortOrder?: "ASC" | "DESC";
-                /** @description Get Shipment labels by passing vendor shipment identifier. */
+                /** @description Filters results to shipment labels with the specified vendor shipment identifier. */
                 vendorShipmentIdentifier?: string;
             };
             header?: never;
@@ -87075,7 +87373,7 @@ export interface operations {
             };
         };
     };
-    vendorTransactionStatus_getTransaction: {
+    getTransaction: {
         parameters: {
             query?: never;
             header?: never;
