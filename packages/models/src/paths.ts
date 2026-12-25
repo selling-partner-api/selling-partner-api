@@ -15200,19 +15200,44 @@ export interface components {
          */
         "financeRemittance-2026-03-17_RemittanceStatus": "IN_PROGRESS" | "SUCCESSFUL" | "FAILED";
         /**
+         * @description Additional information about an adjustment or reimbursement.
+         * @example {
+         *       "adjustmentId": "10000000001",
+         *       "claimId": "10000000002",
+         *       "reasonCode": "BuyerNeverReceived",
+         *       "reasonDescription": "Buyer never received the item"
+         *     }
+         */
+        "finances_2024-06-19_AdjustmentContext": {
+            /** @description The identifier of the adjustment or reimbursement. */
+            adjustmentId?: string;
+            /** @description The identifier of the claim that led to the reimbursement, such as a SAFE-T claim or an Amazon Shipping claim. */
+            claimId?: string;
+            /** @description The reason code for the adjustment. */
+            reasonCode?: string;
+            /** @description The description of the reason code. */
+            reasonDescription?: string;
+        };
+        /**
          * @description Additional information related to Amazon Pay.
          * @example {
          *       "storeName": "Store 1",
          *       "orderType": "Order Type",
-         *       "channel": "MFN"
+         *       "channel": "MFN",
+         *       "sellerStoreName": "Seller Store",
+         *       "providerId": "10000000003"
          *     }
          */
         "finances_2024-06-19_AmazonPayContext": {
-            /** @description The channel of the transaction. For example: `MFN`. */
+            /** @description The sales channel for the transaction. */
             channel?: string;
-            /** @description The order type of the transaction. */
+            /** @description **Deprecated.** Not returned. The order type of the transaction. */
             orderType?: string;
-            /** @description The name of the store that is related to the transaction. */
+            /** @description The Amazon-defined identifier of the solution provider. */
+            providerId?: string;
+            /** @description The seller's store name where the payment event occurred. */
+            sellerStoreName?: string;
+            /** @description **Deprecated.** Not returned. Use `sellerStoreName`. The name of the store that is related to the transaction. */
             storeName?: string;
         };
         /**
@@ -15332,7 +15357,7 @@ export interface components {
         "finances_2024-06-19_Context": {
             /** @description The type of context. */
             contextType: string;
-        } & components["schemas"]["finances_2024-06-19_AmazonPayContext"] & components["schemas"]["finances_2024-06-19_ProductContext"] & components["schemas"]["finances_2024-06-19_PaymentsContext"] & components["schemas"]["finances_2024-06-19_DeferredContext"] & components["schemas"]["finances_2024-06-19_BusinessContext"] & components["schemas"]["finances_2024-06-19_TimeRangeContext"];
+        } & components["schemas"]["finances_2024-06-19_AmazonPayContext"] & components["schemas"]["finances_2024-06-19_ProductContext"] & components["schemas"]["finances_2024-06-19_PaymentsContext"] & components["schemas"]["finances_2024-06-19_DeferredContext"] & components["schemas"]["finances_2024-06-19_BusinessContext"] & components["schemas"]["finances_2024-06-19_TimeRangeContext"] & components["schemas"]["finances_2024-06-19_PromotionContext"] & components["schemas"]["finances_2024-06-19_AdjustmentContext"] & components["schemas"]["finances_2024-06-19_OrderContext"];
         /** @description A list of additional information about the item. */
         "finances_2024-06-19_Contexts": components["schemas"]["finances_2024-06-19_Context"][];
         /** @description A currency type and amount. */
@@ -15396,7 +15421,7 @@ export interface components {
              * @description Enumerated set of related item identifier names for the item.
              * @enum {string}
              */
-            itemRelatedIdentifierName?: "ORDER_ADJUSTMENT_ITEM_ID" | "COUPON_ID" | "REMOVAL_SHIPMENT_ITEM_ID" | "TRANSACTION_ID" | "INVOICE_ID";
+            itemRelatedIdentifierName?: "ORDER_ADJUSTMENT_ITEM_ID" | "COUPON_ID" | "REMOVAL_SHIPMENT_ITEM_ID" | "TRANSACTION_ID";
             /** @description Corresponding value to `ItemRelatedIdentifierName`. */
             itemRelatedIdentifierValue?: string;
         };
@@ -15427,6 +15452,16 @@ export interface components {
             /** @description The name of the marketplace where the transaction occurred. For example: `Amazon.com`,`Amazon.in` */
             marketplaceName?: string;
         };
+        /**
+         * @description Additional information about the order.
+         * @example {
+         *       "sellerOrderId": "123-1234567-1234567"
+         *     }
+         */
+        "finances_2024-06-19_OrderContext": {
+            /** @description The order identifier that the seller assigned to the order. */
+            sellerOrderId?: string;
+        };
         /** @description Metadata that describes the seller. */
         "finances_2024-06-19_PartnerMetadata": {
             /** @description The type of account. */
@@ -15437,21 +15472,44 @@ export interface components {
             partnerId?: string;
         };
         /**
+         * @description A payment instrument that was charged for a transaction.
+         * @example {
+         *       "paymentMethod": "Visa",
+         *       "accountTail": "1234"
+         *     }
+         */
+        "finances_2024-06-19_Payment": {
+            /** @description The last four digits of the payment instrument. */
+            accountTail?: string;
+            /** @description The type of payment instrument.
+             *
+             *     **Example:** `Visa` */
+            paymentMethod?: string;
+        };
+        /**
          * @description Additional information related to payments-related transactions.
          * @example {
          *       "paymentType": "Debit Card",
          *       "paymentMethod": "BANK",
          *       "paymentReference": "XXXXX123",
-         *       "paymentDate": "2020-07-14T03:35:13.214Z"
+         *       "paymentDate": "2020-07-14T03:35:13.214Z",
+         *       "payments": [
+         *         {
+         *           "paymentMethod": "Visa",
+         *           "accountTail": "1234"
+         *         }
+         *       ]
          *     }
          */
         "finances_2024-06-19_PaymentsContext": {
             paymentDate?: components["schemas"]["finances_2024-06-19_Date"];
-            /** @description The method of payment. */
+            /** @description **Deprecated.** Not returned. Use `payments[].paymentMethod`. The method of payment. */
             paymentMethod?: string;
-            /** @description The reference number of the payment. */
+            /** @description **Deprecated.** Not returned. The reference number of the payment. */
             paymentReference?: string;
-            /** @description The type of payment. */
+            /** @description The payment instruments that were charged for the transaction. There is one entry per instrument. */
+            payments?: components["schemas"]["finances_2024-06-19_Payment"][];
+            /** @description **Deprecated.** Not returned. The type of payment. */
             paymentType?: string;
         };
         /**
@@ -15476,13 +15534,67 @@ export interface components {
             /** @description The Stock Keeping Unit (SKU) of the item. */
             sku?: string;
         };
+        /**
+         * @description Details of an applied promotion, such as its identifier, type, and description.
+         * @example {
+         *       "promotionId": "a1b2c3d4-0000-0000-0000-000000000001",
+         *       "promotionType": "Coupon",
+         *       "promotionDescription": "Save 10% on Product A",
+         *       "promotionDetails": {
+         *         "paymentEventId": "a1b2c3d4-0000-0000-0000-000000000001_2026-01-06_redemption",
+         *         "redemptionCount": 2
+         *       }
+         *     }
+         */
+        "finances_2024-06-19_Promotion": {
+            /** @description The description of the promotion. */
+            promotionDescription?: string;
+            promotionDetails?: components["schemas"]["finances_2024-06-19_PromotionDetails"];
+            /** @description An identifier for the promotion. */
+            promotionId?: string;
+            /** @description The type of promotion.
+             *
+             *     **Example:** `Coupon` */
+            promotionType?: string;
+        };
+        /**
+         * @description Additional information about promotions.
+         * @example {
+         *       "promotions": [
+         *         {
+         *           "promotionId": "a1b2c3d4-0000-0000-0000-000000000001",
+         *           "promotionType": "Coupon"
+         *         }
+         *       ]
+         *     }
+         */
+        "finances_2024-06-19_PromotionContext": {
+            /** @description The promotions that are applied, with their details. */
+            promotions?: components["schemas"]["finances_2024-06-19_Promotion"][];
+        };
+        /**
+         * @description Additional details for the promotion.
+         * @example {
+         *       "paymentEventId": "a1b2c3d4-0000-0000-0000-000000000001_2026-01-06_redemption",
+         *       "redemptionCount": 2
+         *     }
+         */
+        "finances_2024-06-19_PromotionDetails": {
+            /** @description The identifier of the payment event that the promotion is associated with. */
+            paymentEventId?: string;
+            /**
+             * Format: int64
+             * @description The number of times the promotion was redeemed.
+             */
+            redemptionCount?: number;
+        };
         /** @description Related business identifier of the transaction. */
         "finances_2024-06-19_RelatedIdentifier": {
             /**
              * @description An enumerated set of related business identifier names.
              * @enum {string}
              */
-            relatedIdentifierName?: "ORDER_ID" | "SHIPMENT_ID" | "FINANCIAL_EVENT_GROUP_ID" | "REFUND_ID" | "INVOICE_ID" | "DISBURSEMENT_ID" | "TRANSFER_ID" | "DEFERRED_TRANSACTION_ID" | "RELEASE_TRANSACTION_ID" | "SETTLEMENT_ID" | "ADJUSTMENT_EVENT_ID" | "SELLER_REMOVAL_ORDER_ID";
+            relatedIdentifierName?: "ORDER_ID" | "SHIPMENT_ID" | "FINANCIAL_EVENT_GROUP_ID" | "REFUND_ID" | "INVOICE_ID" | "DISBURSEMENT_ID" | "TRANSFER_ID" | "DEFERRED_TRANSACTION_ID" | "RELEASE_TRANSACTION_ID" | "SETTLEMENT_ID";
             /** @description Corresponding value of `RelatedIdentifierName`. */
             relatedIdentifierValue?: string;
         };
@@ -15656,8 +15768,8 @@ export interface components {
          *       "contexts": [
          *         {
          *           "contextType": "AmazonPayContext",
-         *           "storeName": "Store 1",
-         *           "orderType": "Order Type",
+         *           "sellerStoreName": "Seller Store",
+         *           "providerId": "10000000003",
          *           "channel": "MFN"
          *         }
          *       ]
